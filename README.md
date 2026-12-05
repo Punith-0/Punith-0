@@ -1,4 +1,4 @@
-<img src="assets/wano-ryuo-code-rain.webp" width="960" alt="Punith Dewangan. Falling code forms the name beside an illustrated pirate with a flowing Ryuo aura.">
+<img src="assets/wano-ryuo-ember-rain.webp" width="960" alt="Punith Dewangan. Crimson and gold code rain forms the name beside an illustrated pirate with a flowing Ryuo aura.">
 
 I build software around practical problems, from traffic simulations to campus tools. I like making the logic visible so people can understand what the system is doing and try it themselves.
 
