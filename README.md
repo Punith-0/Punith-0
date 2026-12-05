@@ -1,4 +1,4 @@
-<img src="assets/profile-banner.svg" width="960" alt="Punith Dewangan. Animated crimson lightning and shockwaves around an illustrated pirate.">
+<img src="assets/profile-banner.svg" width="960" alt="Punith Dewangan. Falling code forms the name beside an illustrated pirate with a flowing Ryuo aura.">
 
 I build software around practical problems, from traffic simulations to campus tools. I like making the logic visible so people can understand what the system is doing and try it themselves.
 
